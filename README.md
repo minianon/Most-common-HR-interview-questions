@@ -152,4 +152,4 @@
 
 ## Authors
 
-- [@MiniAnon](https://t-bot-blush.vercel.app/_)
+- [@Tushar Bhardwaj](https://minianonlink.vercel.app/tusharbhardwaj)
