@@ -152,4 +152,4 @@
 
 ## Authors
 
-- [@Tushar Bhardwaj](https://minianonlink.vercel.app/tusharbhardwaj)
+- [@Tushar Bhardwaj](https://link.minianon.in/tusharbhardwaj)
