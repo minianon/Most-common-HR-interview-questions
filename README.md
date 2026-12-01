@@ -1,5 +1,12 @@
-# HR Interview – 30 Most Common Questions 
-<img src="https://github.com/TuShArBhArDwA/Most-common-HR-interview-questions/blob/main/hr.png" width="80%" />
+# HR Interview Questions — Practice Guide
+
+30 common behavioral and HR interview questions with answer frameworks and illustrative examples.
+
+![HR interview guide](./hr.png)
+
+## How to use this guide
+
+Use these examples to practise your own answers. Adapt them to your actual experience, the role, and the company; do not repeat another person's achievements or make claims you cannot substantiate. For behavioral questions, use the STAR method (Situation, Task, Action, Result).
 
 ---
 
@@ -147,9 +154,18 @@
 
 ---
 
-### **Get More Questions here ->** [View File](https://topmate-staging.s3.amazonaws.com/h5PCjWj8P3vAmhy8b1ejss.pdf)
----
+## Further reading
 
-## Authors
+Explore my [career and interview preparation resources](https://topmate.io/tusharbhardwaj).
 
-- [@Tushar Bhardwaj](https://link.minianon.in/tusharbhardwaj)
+## License
+
+See [LICENSE](LICENSE).
+
+## About the maintainer
+
+I'm [Tushar Bhardwaj](https://minianon.in), known online as Mini Anon. I share developer resources, build products, and mentor developers.
+
+[Portfolio](https://minianon.in) · [LinkedIn](https://www.linkedin.com/in/minianon) · [X](https://x.com/minianondev) · [Medium](https://medium.com/@minianon)
+
+[Learning resources and mentorship](https://topmate.io/tusharbhardwaj) · [GitHub Sponsors](https://github.com/sponsors/minianon) · [Buy me a chai](https://buymeachai.ezee.li/minianon)
